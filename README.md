@@ -92,7 +92,7 @@ Your contributions help improve the book for future readers and students. Thank 
 ## Attribution
 If you use these codes, methods, or examples in your own projects, research, or publications, please cite the book:
 
-> **Jorquera, H., & Gelmi, C. A. (2026). *Numerical Methods in Chemical Process Engineering Using Python: Tools for Modeling, Simulation, and Optimization.* New York, NY: Springer.**
+> **Jorquera, H., & Gelmi, C. A. (2026). *Numerical Methods in Chemical Process Engineering Using Python: Tools for Modeling, Simulation, and Optimization.* Cham, Switzerland: Springer. [DOI: 10.1007/978-3-032-22958-8](https://doi.org/10.1007/978-3-032-22958-8)**
 
 ---
 

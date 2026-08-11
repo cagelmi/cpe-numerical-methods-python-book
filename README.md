@@ -9,7 +9,7 @@
 
 This repository contains the official Python source code and case studies for the book **Numerical Methods in Chemical Process Engineering Using Python: Tools for Modeling, Simulation, and Optimization**, published by **Springer Cham** (forthcoming, July 2026).
 
-The book is available on [Amazon](https://www.amazon.com/dp/303222957X/) and [Springer](https://link.springer.com/book/9783032229571).
+The book is available on [Amazon](https://www.amazon.com/dp/303222957X/) and [Springer](https://link.springer.com/book/10.1007/978-3-032-22958-8).
 
 ## Authors
 * **Héctor Jorquera, Ph.D.** –[Academic Profile](https://www.ing.uc.cl/academicos-e-investigadores/hector-ivan-joaquin-jorquera-gonzalez/)
